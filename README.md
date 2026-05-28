@@ -47,8 +47,5 @@ python netflix_data_analytics.py
 - Most Netflix content consists of Movies
 - USA produces highest content
 - Drama is highly popular
-
----
-
 ## 👨‍💻 Author
 Bhashyam Sree Darshan
